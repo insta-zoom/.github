@@ -12,6 +12,7 @@
 ## Links
 
 - Website: [https://insta-zoom.de](https://insta-zoom.de)
+- - **Instagram Story Viewer (anonym):** [https://insta-zoom.de/instagram-story-viewer/](https://insta-zoom.de/instagram-story-viewer/)
 - Kontakt: contact@insta-zoom.de
 
 
