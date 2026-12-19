@@ -23,3 +23,28 @@
 
 
 
+
+
+## Offizielle Profile & Links
+
+- Website: [insta-zoom.de](https://insta-zoom.de)
+- X: [x.com/instazoom_de](https://x.com/instazoom_de)
+- YouTube: [youtube.com/@instazoom_de](https://www.youtube.com/@instazoom_de)
+- LinkedIn: [linkedin.com/company/instazoom](https://www.linkedin.com/company/instazoom/)
+- Pinterest: [pinterest.com/instazoom_de](https://www.pinterest.com/instazoom_de/)
+- Crunchbase: [crunchbase.com/organization/instazoom-9b5c](https://www.crunchbase.com/organization/instazoom-9b5c)
+- Product Hunt: [producthunt.com/products/instazoom-3](https://www.producthunt.com/products/instazoom-3)
+- SaaSHub: [saashub.com/instazoom-de](https://www.saashub.com/instazoom-de)
+- about.me: [about.me/insta-zoom](https://about.me/insta-zoom)
+- Gravatar: [gravatar.com/instazoomapp](https://gravatar.com/instazoomapp)
+
+
+
+
+
+
+
+
+
+
+
