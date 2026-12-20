@@ -13,7 +13,7 @@
 
 - Website: [https://insta-zoom.de](https://insta-zoom.de)
 - **Instagram Story Viewer:** [insta-zoom.de/instagram-story-viewer/](https://insta-zoom.de/instagram-story-viewer/)
-- Kontakt: [secure value: vault_12934193_username]
+- Kontakt: contact@insta-zoom.de
 
 ## Offizielle Profile & Links
 
@@ -27,25 +27,8 @@
 - SaaSHub: [saashub.com/instazoom-de](https://www.saashub.com/instazoom-de)
 - about.me: [about.me/insta-zoom](https://about.me/insta-zoom)
 - Gravatar: [gravatar.com/instazoomapp](https://gravatar.com/instazoomapp)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Hashnode: [instazoom-de.hashnode.dev](https://instazoom-de.hashnode.dev)
+- Bluesky: [bsky.app/profile/instazoom-de.bsky.social](https://bsky.app/profile/instazoom-de.bsky.social)
+- Mastodon: [mastodon.social/@instazoom_de](https://mastodon.social/@instazoom_de)
+- Speaker Deck: [speakerdeck.com/instazoomde](https://speakerdeck.com/instazoomde)
+- Issuu: [issuu.com/instazoom_de](https://issuu.com/instazoom_de)
